@@ -1,0 +1,76 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Blog palette */
+  --bg:        #f8f5f0;
+  --bg2:       #f2ede6;
+  --surface:   #ffffff;
+  --surface2:  #faf8f5;
+  --border:    #e8e2d9;
+  --border2:   #d4cdc3;
+  --accent:    #5b9fd4;
+  --accent-d:  rgba(91,159,212,0.10);
+  --amber:     #e8923a;
+  --amber-d:   rgba(232,146,58,0.10);
+  --green:     #4a9960;
+  --green-d:   rgba(74,153,96,0.10);
+  --red:       #c0392b;
+  --red-d:     rgba(192,57,43,0.08);
+  --yellow:    #b45309;
+  --yellow-d:  rgba(180,83,9,0.08);
+  --ink:       #2c2c2c;
+  --ink2:      #6b6560;
+  --ink3:      #a89f96;
+  --ink4:      #c8c2bb;
+  --display:   'Cormorant Garamond', Georgia, serif;
+  --body:      'Outfit', sans-serif;
+  --r:         10px;
+  --r2:        14px;
+  --shadow:    0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow2:   0 4px 12px rgba(0,0,0,0.08);
+}
+
+html { font-family: var(--body); background: var(--bg); color: var(--ink); }
+body { min-height: 100vh; }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink4); }
+
+input, select, textarea {
+  font-family: var(--body);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--ink);
+  padding: 9px 12px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  width: 100%;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-d);
+}
+select option { background: var(--surface); }
+textarea { resize: vertical; line-height: 1.6; }
+
+.label {
+  font-family: var(--body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r2);
+  box-shadow: var(--shadow);
+}
